@@ -1,0 +1,284 @@
+/* Sinagtala Skin Clinic landing page. Every class starts with "gu-". */
+
+.gu-html { scroll-behavior: smooth; }
+.gu-body { margin: 0; }
+
+.gu-page {
+  --gu-primary: #41466b;
+  --gu-background: #f3f3f9;
+  --gu-accent: #f4be9e;
+  --gu-border: #c9cbe0;
+  --gu-white: #ffffff;
+  --gu-side: 64px;
+  --gu-section: 112px;
+  --gu-curve: min(6.25vw, 120px);
+  --gu-overlap: max(72px, 5vw);
+  background: var(--gu-white);
+  color: var(--gu-primary);
+  font-family: "Figtree", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  overflow-x: clip;
+}
+.gu-page, .gu-page * { box-sizing: border-box; }
+.gu-page img { display: block; max-width: 100%; }
+
+.gu-container {
+  width: 100%;
+  max-width: calc(1280px + 2 * var(--gu-side));
+  margin: 0 auto;
+  padding: 0 var(--gu-side);
+}
+
+/* Text */
+.gu-page .gu-h1, .gu-page .gu-h2, .gu-page .gu-h3 {
+  margin: 0;
+  color: inherit;
+  font-family: "Marcellus", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+.gu-page .gu-h1 { font-size: 64px; }
+.gu-page .gu-h2 { font-size: 44px; }
+.gu-page .gu-h3 { font-size: 32px; }
+.gu-page .gu-text { margin: 0; font-size: 18px; line-height: 1.5; }
+
+/* Button */
+.gu-page .gu-button {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: var(--gu-accent);
+  color: var(--gu-primary);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color .2s;
+}
+.gu-page .gu-button:hover { background: #f7cfb6; }
+.gu-page .gu-button:focus-visible, .gu-page .gu-footer-link:focus-visible {
+  outline: 3px solid var(--gu-accent);
+  outline-offset: 3px;
+}
+
+/* 1. Hero */
+.gu-hero {
+  position: relative;
+  padding: 20px 0 calc(var(--gu-curve) * .5556);
+  background: var(--gu-primary) url("images/hero-bg.png") center / cover no-repeat;
+  color: var(--gu-background);
+}
+.gu-page .gu-hero-logo { width: 150px; height: 60px; margin: 0 auto 40px; }
+.gu-hero-row {
+  display: grid;
+  grid-template-columns: minmax(0, 520fr) minmax(0, 680fr);
+  gap: 80px;
+  align-items: center;
+}
+.gu-hero-text { padding-top: 24px; }
+.gu-hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 32px;
+}
+.gu-page .gu-hero-photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  object-position: center bottom;
+}
+.gu-page .gu-hero-curve {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: var(--gu-curve);
+}
+
+/* 2. Guide and form */
+.gu-guide { padding: 86px 0; background: var(--gu-background); }
+.gu-guide-row {
+  display: grid;
+  grid-template-columns: minmax(0, 590fr) minmax(0, 650fr);
+  gap: 40px;
+  align-items: center;
+}
+.gu-guide-text { max-width: 520px; padding-top: 24px; }
+.gu-guide-image {
+  position: relative;
+  width: 100%;
+  max-width: 544px;
+  aspect-ratio: 544 / 479;
+  margin: 24px 0;
+  overflow: hidden;
+}
+.gu-page .gu-guide-image-file {
+  position: absolute;
+  top: -15.08%;
+  left: 0;
+  width: 100%;
+  height: 138.93%;
+}
+.gu-inside-list {
+  display: grid;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.gu-inside-item { display: flex; align-items: center; gap: 8px; min-height: 48px; }
+.gu-page .gu-inside-icon { flex: none; width: 32px; height: 32px; }
+
+.gu-form-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 920px;
+  padding: 40px;
+  border: 1px solid var(--gu-white);
+  border-radius: 16px;
+  background: var(--gu-white);
+  box-shadow: 0 12px 32px #41466b14, 0 1px 2px #41466b0f;
+  scroll-margin-top: 24px;
+}
+.gu-form-placeholder {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-height: 360px;
+  padding: 24px;
+  border: 2px dashed var(--gu-border);
+  border-radius: 8px;
+  background: var(--gu-background);
+  font-weight: 700;
+  text-align: center;
+}
+
+/* 3. What you will learn */
+.gu-learn { padding: var(--gu-section) 0; background: #f3f3f93d; }
+.gu-learn-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 80px;
+  align-items: start;
+}
+.gu-learn-text { min-height: 97px; padding-top: 16px; }
+.gu-learn-image {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 4 / 5;
+  margin-top: 16px;
+  overflow: hidden;
+}
+.gu-page .gu-learn-image-file {
+  position: absolute;
+  top: 0;
+  left: -.31%;
+  width: 102.16%;
+  max-width: none;
+  height: 99.94%;
+}
+.gu-learn-list { display: grid; gap: 65px; padding-top: 40px; }
+.gu-learn-item { display: flex; align-items: flex-start; gap: 20px; }
+.gu-page .gu-learn-icon { flex: none; width: 48px; height: 48px; }
+.gu-learn-item-content { display: grid; flex: 1; gap: 12px; min-width: 0; }
+
+/* 4. Why trust this guide */
+.gu-trust { padding: var(--gu-section) 0; background: var(--gu-background); text-align: center; }
+.gu-trust-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px;
+  margin: 80px 0 32px;
+}
+.gu-page .gu-trust-number { width: 50px; height: 50px; margin: 0 auto 24px; }
+.gu-page .gu-trust-number-two { transform: translate(2.7px, 2.7px) scale(1.12); }
+
+/* 5. Final call to action. The see-through curve overlaps the footer. */
+.gu-cta {
+  position: relative;
+  z-index: 1;
+  min-height: 609px;
+  margin-bottom: calc(-1 * var(--gu-overlap));
+  padding: var(--gu-section) 0 200px;
+  background: url("images/cta-bg.png") center bottom / cover no-repeat;
+  color: var(--gu-background);
+  text-align: center;
+}
+.gu-cta-line { display: block; }
+.gu-cta-text { padding: 24px 0 32px; }
+
+/* 6. Footer */
+.gu-footer { padding: 40px 0; background: var(--gu-background); }
+.gu-page .gu-footer-logo { width: 150px; height: 176px; margin: 0 auto 80px; object-fit: cover; }
+.gu-footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding-top: 32px;
+  border-top: 1px solid var(--gu-border);
+}
+.gu-footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.gu-page .gu-footer-link { color: inherit; text-decoration: underline; }
+
+/* Small desktop and landscape tablet */
+@media (max-width: 1279px) {
+  .gu-page { --gu-side: 40px; --gu-section: 88px; }
+  .gu-page .gu-h1 { font-size: 52px; }
+  .gu-page .gu-h2 { font-size: 38px; }
+  .gu-page .gu-h3 { font-size: 28px; }
+  .gu-hero-row, .gu-learn-row { gap: 48px; }
+  .gu-hero-content { padding-bottom: calc(var(--gu-curve) * .7); }
+  .gu-page .gu-hero-photo { align-self: end; }
+  .gu-trust-row { margin-top: 56px; }
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .gu-page .gu-h1 { font-size: 44px; }
+  .gu-page .gu-h2 { font-size: 36px; }
+  .gu-hero-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .gu-guide { padding: 72px 0; }
+  .gu-guide-row, .gu-learn-row { grid-template-columns: minmax(0, 1fr); }
+  .gu-guide-image, .gu-learn-image { margin-right: auto; margin-left: auto; }
+  .gu-form-card { min-height: 0; }
+  .gu-form-placeholder { min-height: 480px; }
+  .gu-learn-text { min-height: 0; }
+  .gu-learn-list { gap: 40px; padding-top: 0; }
+  .gu-trust-row { gap: 32px; }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .gu-page { --gu-side: 20px; --gu-section: 64px; --gu-curve: 36px; }
+  .gu-page .gu-h1 { font-size: 40px; }
+  .gu-page .gu-h2 { font-size: 32px; }
+  .gu-page .gu-h3 { font-size: 24px; }
+  .gu-page .gu-hero-logo { margin-bottom: 32px; }
+  .gu-hero { background-position: 72% center; }
+  .gu-hero-row { grid-template-columns: minmax(0, 1fr); }
+  .gu-hero-content { padding-bottom: 0; }
+  .gu-page .gu-hero-photo { max-width: 440px; margin: 0 auto; }
+  .gu-guide { padding: 48px 0 64px; }
+  .gu-form-card { padding: 28px 20px; }
+  .gu-learn-item { gap: 16px; }
+  .gu-page .gu-learn-icon { width: 40px; height: 40px; }
+  .gu-trust-row { grid-template-columns: minmax(0, 1fr); gap: 40px; margin-top: 48px; }
+  .gu-cta { min-height: 520px; padding-bottom: 170px; }
+  .gu-page .gu-footer-logo { margin-bottom: 48px; }
+  .gu-footer-row { flex-direction: column; align-items: center; text-align: center; }
+  .gu-footer-links { justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gu-html { scroll-behavior: auto; }
+}
