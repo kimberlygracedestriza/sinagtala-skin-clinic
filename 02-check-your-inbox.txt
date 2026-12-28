@@ -1,0 +1,63 @@
+<!-- SINAGTALA THANK YOU 2 of 3: Check your inbox -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Marcellus&display=swap">
+<style>
+html, body { overflow-x: clip; }
+.gu-t2 { width: 100vw; max-width: 100vw; margin-left: calc(50% - 50vw); background: #ffffff; color: #41466b; font-family: "Figtree", Arial, sans-serif; font-size: 18px; line-height: 1.5; }
+.gu-t2, .gu-t2 * { box-sizing: border-box; }
+.gu-t2 img { display: block; max-width: 100%; }
+.gu-t2 .gu-container { width: 100%; max-width: 1408px; margin: 0 auto; padding: 0 64px; }
+.gu-t2 .gu-text { margin: 0; color: inherit; font-family: "Figtree", Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 1.5; }
+@media (max-width: 1279px) { .gu-t2 .gu-container { padding: 0 40px; } }
+@media (max-width: 767px) { .gu-t2 .gu-container { padding: 0 20px; } }
+.gu-t2 .gu-inbox { padding: 112px 0; }
+.gu-t2 .gu-row { display: grid; grid-template-columns: minmax(0, 640fr) minmax(0, 592fr); gap: 48px; align-items: center; }
+.gu-t2 .gu-h2 { margin: 0; color: inherit; font-family: "Marcellus", Georgia, serif; font-size: 32px; font-weight: 400; line-height: 1.2; letter-spacing: 0; }
+.gu-t2 .gu-list { display: grid; gap: 36px; margin: 36px 0 0; padding: 0; list-style: none; }
+.gu-t2 .gu-item { display: flex; align-items: center; gap: 24px; margin: 0; }
+.gu-t2 .gu-icon { flex: none; width: 50px; height: 50px; }
+.gu-t2 .gu-icon-two { transform: translate(2.7px, 2.7px) scale(1.12); }
+.gu-t2 .gu-photo { width: 100%; height: auto; border-radius: 24px; }
+.gu-t2 .gu-help { max-width: 600px; margin: 80px auto 0; }
+.gu-t2 .gu-help .gu-list { gap: 24px; margin: 24px 0; }
+.gu-t2 .gu-button { display: inline-block; padding: 10px 22px; border: 2px solid #41466b; border-radius: 999px; background: transparent; color: #41466b; font-family: "Figtree", Arial, sans-serif; font-size: 18px; font-weight: 700; line-height: 1.5; text-align: center; text-decoration: none; transition: background-color .2s, color .2s; }
+.gu-t2 .gu-button:hover { background: #41466b; color: #f3f3f9; }
+.gu-t2 .gu-button:focus-visible { outline: 3px solid #f4be9e; outline-offset: 3px; }
+@media (max-width: 991px) {
+  .gu-t2 .gu-inbox { padding: 88px 0; }
+  .gu-t2 .gu-row { grid-template-columns: minmax(0, 1fr); }
+  .gu-t2 .gu-photo { max-width: 592px; margin: 0 auto; }
+}
+@media (max-width: 767px) {
+  .gu-t2 .gu-inbox { padding: 64px 0; }
+  .gu-t2 .gu-h2 { font-size: 28px; line-height: 1.3; }
+  .gu-t2 .gu-list { gap: 24px; margin-top: 24px; }
+  .gu-t2 .gu-item { gap: 16px; }
+  .gu-t2 .gu-photo { border-radius: 16px; }
+  .gu-t2 .gu-help { margin-top: 64px; }
+}
+</style>
+<div class="gu-t2">
+  <section class="gu-inbox">
+    <div class="gu-container">
+      <div class="gu-row">
+        <div class="gu-steps">
+          <h2 class="gu-h2">Check your inbox</h2>
+          <ol class="gu-list">
+          <li class="gu-item"><img class="gu-icon" src="https://files.leadconnectorhq.com/file/6b3110db2af8f74da255851a/number-1.png" alt="1" width="50" height="50"><p class="gu-text">Look for an email from Sinagtala Skin &amp; Wellness Clinic. It should arrive in a minute.</p></li>
+          <li class="gu-item"><img class="gu-icon gu-icon-two" src="https://files.leadconnectorhq.com/file/6b3110dc666e5342570974fb/number-2.svg" alt="2" width="50" height="50"><p class="gu-text">Open the one with the subject &#8220;Your guide is here: Facial, Peel, or Laser?&#8221;</p></li>
+          </ol>
+        </div>
+        <img class="gu-photo" src="https://files.leadconnectorhq.com/file/6b32409bb4bcef2d24524bdb/thankyou-inbox.png" alt="Example inbox with the guide email at the top" width="592" height="592">
+      </div>
+      <div class="gu-help">
+        <h2 class="gu-h2">Can&#8217;t find the email?</h2>
+        <ul class="gu-list">
+          <li class="gu-item"><img class="gu-icon" src="https://files.leadconnectorhq.com/file/6b3110da2af8f74da25584f2/icon-star.png" alt="" width="50" height="50"><p class="gu-text">Check your Spam and Promotions folders.</p></li>
+          <li class="gu-item"><img class="gu-icon" src="https://files.leadconnectorhq.com/file/6b3110da2af8f74da25584f2/icon-star.png" alt="" width="50" height="50"><p class="gu-text">Still nothing after five minutes? Your address may have a typo.</p></li>
+        </ul>
+        <!-- Goes back to the Opt-in step's form -->
+        <a class="gu-button" href="/opt-in#gu-form">Go back and sign up again</a>
+      </div>
+    </div>
+  </section>
+</div>

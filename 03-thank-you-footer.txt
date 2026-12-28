@@ -1,0 +1,38 @@
+<!-- SINAGTALA THANK YOU 3 of 3: Footer -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Marcellus&display=swap">
+<style>
+html, body { overflow-x: clip; }
+.gu-t3 { width: 100vw; max-width: 100vw; margin-left: calc(50% - 50vw); background: #41466b; color: #f3f3f9; font-family: "Figtree", Arial, sans-serif; font-size: 18px; line-height: 1.5; }
+.gu-t3, .gu-t3 * { box-sizing: border-box; }
+.gu-t3 img { display: block; max-width: 100%; }
+.gu-t3 .gu-container { width: 100%; max-width: 1408px; margin: 0 auto; padding: 0 64px; }
+.gu-t3 .gu-text { margin: 0; color: inherit; font-family: "Figtree", Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 1.5; }
+@media (max-width: 1279px) { .gu-t3 .gu-container { padding: 0 40px; } }
+@media (max-width: 767px) { .gu-t3 .gu-container { padding: 0 20px; } }
+.gu-t3 .gu-footer { padding: 40px 0; }
+.gu-t3 .gu-logo { width: 150px; height: 176px; margin: 0 auto 20px; object-fit: cover; }
+.gu-t3 .gu-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 24px; padding-top: 32px; border-top: 1px solid #f3f3f9; }
+.gu-t3 .gu-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.gu-t3 .gu-link { color: inherit; text-decoration: underline; }
+@media (max-width: 767px) {
+  .gu-t3 .gu-footer { padding: 48px 0 64px; }
+  .gu-t3 .gu-logo { margin-bottom: 40px; }
+  .gu-t3 .gu-bottom { flex-flow: column-reverse nowrap; align-items: center; gap: 32px; padding-top: 24px; text-align: center; }
+  .gu-t3 .gu-links { flex-direction: column; align-items: center; gap: 16px; }
+}
+</style>
+<div class="gu-t3">
+  <footer class="gu-footer">
+    <div class="gu-container">
+      <img class="gu-logo" src="https://files.leadconnectorhq.com/file/6b32409bd3b7319338a85062/logo-footer-light.png" alt="Sinagtala Skin Clinic" width="150" height="176">
+      <div class="gu-bottom">
+        <p class="gu-text">&#169; 2026 Sinagtala Skin Clinic. All rights reserved.</p>
+        <div class="gu-links">
+          <!-- Replace # with your real page links -->
+          <a class="gu-text gu-link" href="#">Privacy Policy</a>
+          <a class="gu-text gu-link" href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
