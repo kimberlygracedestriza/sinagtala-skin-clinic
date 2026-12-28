@@ -1,0 +1,25 @@
+<!-- SINAGTALA 3 of 7: Form heading (RIGHT column of the form section) -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Marcellus&display=swap">
+<style>
+.gu-s3 { --gu-primary: #41466b; --gu-background: #f3f3f9; --gu-accent: #f4be9e; --gu-border: #c9cbe0; --gu-white: #ffffff; --gu-side: 64px; --gu-section: 112px; --gu-curve: min(6.25vw, 120px); --gu-overlap: max(72px, 5vw); color: var(--gu-primary); font-family: "Figtree", Arial, sans-serif; font-size: 18px; line-height: 1.5; overflow-x: clip; }
+.gu-s3, .gu-s3 * { box-sizing: border-box; }
+.gu-s3 img { display: block; max-width: 100%; }
+.gu-s3 .gu-h2 { margin: 0; color: inherit; font-family: "Marcellus", Georgia, serif; font-weight: 400; line-height: 1.2; letter-spacing: 0; }
+.gu-s3 .gu-h2 { font-size: 44px; }
+@media (max-width: 1279px) {
+  .gu-s3 { --gu-side: 40px; --gu-section: 88px; }
+  .gu-s3 .gu-h2 { font-size: 38px; }
+}
+@media (max-width: 991px) {
+  .gu-s3 .gu-h2 { font-size: 36px; }
+}
+@media (max-width: 767px) {
+  .gu-s3 { --gu-side: 20px; --gu-section: 64px; --gu-overlap: 82px; }
+  .gu-s3 .gu-h2 { font-size: 32px; }
+}
+.gu-s3 .gu-h2 { scroll-margin-top: 60px; }
+</style>
+<div class="gu-s3">
+<h2 class="gu-h2" id="gu-form">Where should we send your guide?</h2>
+</div>
+<!-- ADD HIGHLEVEL FORM ELEMENT directly below this code element, in the same RIGHT column -->

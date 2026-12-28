@@ -1,0 +1,41 @@
+<!-- SINAGTALA 6 of 7: Final call to action -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Marcellus&display=swap">
+<style>
+.gu-s6 { --gu-primary: #41466b; --gu-background: #f3f3f9; --gu-accent: #f4be9e; --gu-border: #c9cbe0; --gu-white: #ffffff; --gu-side: 64px; --gu-section: 112px; --gu-curve: min(6.25vw, 120px); --gu-overlap: max(72px, 5vw); background: var(--gu-white); color: var(--gu-primary); font-family: "Figtree", Arial, sans-serif; font-size: 18px; line-height: 1.5; overflow-x: clip; }
+.gu-s6, .gu-s6 * { box-sizing: border-box; }
+.gu-s6 img { display: block; max-width: 100%; }
+.gu-s6 .gu-container { width: 100%; max-width: calc(1280px + 2 * var(--gu-side)); margin: 0 auto; padding: 0 var(--gu-side); }
+.gu-s6 .gu-h2 { margin: 0; color: inherit; font-family: "Marcellus", Georgia, serif; font-weight: 400; line-height: 1.2; letter-spacing: 0; }
+.gu-s6 .gu-h2 { font-size: 44px; }
+.gu-s6 .gu-text { margin: 0; font-size: 18px; line-height: 1.5; }
+.gu-s6 .gu-button { display: inline-block; padding: 12px 24px; border-radius: 999px; background: var(--gu-accent); color: var(--gu-primary); font-size: 18px; font-weight: 700; line-height: 1.5; text-align: center; text-decoration: none; transition: background-color .2s; }
+.gu-s6 .gu-button:hover { background: #f7cfb6; }
+.gu-s6 .gu-button:focus-visible { outline: 3px solid var(--gu-accent); outline-offset: 3px; }
+.gu-s6 .gu-cta { position: relative; z-index: 1; min-height: 609px; margin-bottom: calc(-1 * var(--gu-overlap)); padding: var(--gu-section) 0 200px; background: url("https://files.leadconnectorhq.com/file/6b3110d62af8f74da2558461/cta-bg.png") center bottom / cover no-repeat; color: var(--gu-background); text-align: center; }
+.gu-s6 .gu-cta-line { display: block; }
+.gu-s6 .gu-cta-text { padding: 24px 0 32px; }
+@media (max-width: 1279px) {
+  .gu-s6 { --gu-side: 40px; --gu-section: 88px; }
+  .gu-s6 .gu-h2 { font-size: 38px; }
+}
+@media (max-width: 991px) {
+  .gu-s6 .gu-h2 { font-size: 36px; }
+}
+@media (max-width: 767px) {
+  .gu-s6 { --gu-side: 20px; --gu-section: 64px; --gu-overlap: 82px; }
+  .gu-s6 .gu-h2 { font-size: 32px; }
+  .gu-s6 .gu-cta { min-height: 591px; padding: 141px 0 142px; background-image: url("https://files.leadconnectorhq.com/file/6b3110d639728eea04df17c3/cta-bg-mobile.png"); }
+  .gu-s6 .gu-cta-text { padding: 20px 0 24px; }
+}
+.gu-s6 .gu-cta { margin-bottom: 0; }
+.gu-s6 { background: #f3f3f9; }
+</style>
+<div class="gu-s6">
+<section class="gu-cta">
+  <div class="gu-container gu-cta-inner">
+    <h2 class="gu-h2">Your skin, <span class="gu-cta-line">explained before you spend</span></h2>
+    <p class="gu-text gu-cta-text">A free guide for first-timers. Read it tonight, decide in your own time.</p>
+    <a class="gu-button" href="#gu-form">Send me the free guide</a>
+  </div>
+</section>
+</div>

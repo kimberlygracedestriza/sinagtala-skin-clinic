@@ -1,0 +1,58 @@
+<!-- SINAGTALA 2 of 7: Guide details (LEFT column of the form section) -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Marcellus&display=swap">
+<style>
+.gu-s2 { --gu-primary: #41466b; --gu-background: #f3f3f9; --gu-accent: #f4be9e; --gu-border: #c9cbe0; --gu-white: #ffffff; --gu-side: 64px; --gu-section: 112px; --gu-curve: min(6.25vw, 120px); --gu-overlap: max(72px, 5vw); color: var(--gu-primary); font-family: "Figtree", Arial, sans-serif; font-size: 18px; line-height: 1.5; overflow-x: clip; }
+.gu-s2, .gu-s2 * { box-sizing: border-box; }
+.gu-s2 img { display: block; max-width: 100%; }
+.gu-s2 .gu-h2, .gu-s2 .gu-h3 { margin: 0; color: inherit; font-family: "Marcellus", Georgia, serif; font-weight: 400; line-height: 1.2; letter-spacing: 0; }
+.gu-s2 .gu-h2 { font-size: 44px; }
+.gu-s2 .gu-h3 { font-size: 32px; }
+.gu-s2 .gu-text { margin: 0; font-size: 18px; line-height: 1.5; }
+.gu-s2 .gu-guide-text { max-width: 520px; padding-top: 24px; }
+.gu-s2 .gu-guide-image { position: relative; width: 100%; max-width: 544px; aspect-ratio: 544 / 479; margin: 24px 0; overflow: hidden; }
+.gu-s2 .gu-guide-image-file { position: absolute; top: -15.08%; left: 0; width: 100%; height: 138.93%; }
+.gu-s2 .gu-inside-list { display: grid; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none; }
+.gu-s2 .gu-inside-item { display: flex; align-items: center; gap: 8px; min-height: 48px; }
+.gu-s2 .gu-inside-icon { flex: none; width: 32px; height: 32px; }
+@media (max-width: 1279px) {
+  .gu-s2 { --gu-side: 40px; --gu-section: 88px; }
+  .gu-s2 .gu-h2 { font-size: 38px; }
+  .gu-s2 .gu-h3 { font-size: 28px; }
+}
+@media (max-width: 991px) {
+  .gu-s2 .gu-h2 { font-size: 36px; }
+  .gu-s2 .gu-guide-image { margin-right: auto; margin-left: auto; }
+}
+@media (max-width: 767px) {
+  .gu-s2 { --gu-side: 20px; --gu-section: 64px; --gu-overlap: 82px; }
+  .gu-s2 .gu-h2 { font-size: 32px; }
+  .gu-s2 .gu-h3 { font-size: 28px; line-height: 1.3; }
+  .gu-s2 .gu-guide-content .gu-h2 { font-size: 28px; line-height: 1.3; }
+  .gu-s2 .gu-guide-image { aspect-ratio: 350 / 335; }
+  .gu-s2 .gu-guide-image-file { top: -13.9%; height: 127.81%; }
+  .gu-s2 .gu-inside-list { margin-top: 24px; }
+  .gu-s2 .gu-inside-icon { width: 24px; height: 24px; }
+}
+@media (max-width: 767px) {
+  /* phones: show the form column first, as in the mobile design */
+  div:has(.gu-s2):not(:has(.gu-s3)) { order: 2; }
+}
+</style>
+<div class="gu-s2">
+<div class="gu-guide-content">
+  <h2 class="gu-h2">A First-Timer&#8217;s Guide to Acne Marks and Uneven Skin Tone</h2>
+  <p class="gu-text gu-guide-text">A free, plain-language guide for first-timers. Compare facials, peels and lasers by results, recovery time and cost before you book anything.</p>
+  <div class="gu-guide-image">
+    <img class="gu-guide-image-file" src="https://files.leadconnectorhq.com/file/6b3110d664d9377c05a577f4/guide-devices.png" alt="The free guide shown as a book and on a monitor, laptop, tablet and phones">
+  </div>
+  <div class="gu-inside">
+    <h3 class="gu-h3">What&#8217;s inside</h3>
+    <ul class="gu-inside-list">
+      <li class="gu-text gu-inside-item"><img class="gu-inside-icon" src="https://files.leadconnectorhq.com/file/6b3110da2af8f74da25584f2/icon-star.png" alt="" width="32" height="32">A side-by-side chart of facials, peels, and lasers</li>
+      <li class="gu-text gu-inside-item"><img class="gu-inside-icon" src="https://files.leadconnectorhq.com/file/6b3110da2af8f74da25584f2/icon-star.png" alt="" width="32" height="32">Recovery time for each treatment</li>
+      <li class="gu-text gu-inside-item"><img class="gu-inside-icon" src="https://files.leadconnectorhq.com/file/6b3110da2af8f74da25584f2/icon-star.png" alt="" width="32" height="32">Questions to ask before you book</li>
+      <li class="gu-text gu-inside-item"><img class="gu-inside-icon" src="https://files.leadconnectorhq.com/file/6b3110da2af8f74da25584f2/icon-star.png" alt="" width="32" height="32">A skin notes page to bring to your consultation</li>
+    </ul>
+  </div>
+</div>
+</div>

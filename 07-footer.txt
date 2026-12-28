@@ -1,0 +1,42 @@
+<!-- SINAGTALA 7 of 7: Footer -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Marcellus&display=swap">
+<style>
+.gu-s7 { --gu-primary: #41466b; --gu-background: #f3f3f9; --gu-accent: #f4be9e; --gu-border: #c9cbe0; --gu-white: #ffffff; --gu-side: 64px; --gu-section: 112px; --gu-curve: min(6.25vw, 120px); --gu-overlap: max(72px, 5vw); background: var(--gu-white); color: var(--gu-primary); font-family: "Figtree", Arial, sans-serif; font-size: 18px; line-height: 1.5; overflow-x: clip; }
+.gu-s7, .gu-s7 * { box-sizing: border-box; }
+.gu-s7 img { display: block; max-width: 100%; }
+.gu-s7 .gu-container { width: 100%; max-width: calc(1280px + 2 * var(--gu-side)); margin: 0 auto; padding: 0 var(--gu-side); }
+.gu-s7 .gu-text { margin: 0; font-size: 18px; line-height: 1.5; }
+.gu-s7 .gu-footer-link:focus-visible { outline: 3px solid var(--gu-accent); outline-offset: 3px; }
+.gu-s7 .gu-footer { padding: 40px 0; background: var(--gu-background); }
+.gu-s7 .gu-footer-logo { width: 150px; height: 176px; margin: 0 auto 80px; object-fit: cover; }
+.gu-s7 .gu-footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 24px; padding-top: 32px; border-top: 1px solid var(--gu-border); }
+.gu-s7 .gu-footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.gu-s7 .gu-footer-link { color: inherit; text-decoration: underline; }
+@media (max-width: 1279px) {
+  .gu-s7 { --gu-side: 40px; --gu-section: 88px; }
+}
+@media (max-width: 767px) {
+  .gu-s7 { --gu-side: 20px; --gu-section: 64px; --gu-overlap: 82px; }
+  .gu-s7 .gu-footer { padding: 48px 0 64px; }
+  .gu-s7 .gu-footer-logo { margin-bottom: 48px; }
+  .gu-s7 .gu-footer-row { flex-flow: column-reverse nowrap; align-items: center; gap: 32px; padding-top: 24px; text-align: center; }
+  .gu-s7 .gu-footer-links { flex-direction: column; align-items: center; gap: 16px; }
+  .gu-s7 .gu-footer-link { text-decoration: none; }
+}
+.gu-s7 .gu-footer { padding-top: 0; }
+</style>
+<div class="gu-s7">
+<footer class="gu-footer">
+<div class="gu-container">
+  <img class="gu-footer-logo" src="https://files.leadconnectorhq.com/file/6b3110db0d9ed86d4b6678e5/logo-footer.png" alt="Sinagtala Skin Clinic" width="150" height="176">
+  <div class="gu-footer-row">
+    <p class="gu-text">&#169; 2026 Sinagtala Skin Clinic. All rights reserved.</p>
+    <div class="gu-footer-links">
+      <!-- Replace # with your real page links -->
+      <a class="gu-text gu-footer-link" href="#">Privacy Policy</a>
+      <a class="gu-text gu-footer-link" href="#">Terms of Service</a>
+    </div>
+  </div>
+</div>
+  </footer>
+</div>

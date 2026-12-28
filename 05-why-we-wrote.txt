@@ -1,0 +1,53 @@
+<!-- SINAGTALA 5 of 7: Why we wrote this guide -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Marcellus&display=swap">
+<style>
+.gu-s5 { --gu-primary: #41466b; --gu-background: #f3f3f9; --gu-accent: #f4be9e; --gu-border: #c9cbe0; --gu-white: #ffffff; --gu-side: 64px; --gu-section: 112px; --gu-curve: min(6.25vw, 120px); --gu-overlap: max(72px, 5vw); background: var(--gu-white); color: var(--gu-primary); font-family: "Figtree", Arial, sans-serif; font-size: 18px; line-height: 1.5; overflow-x: clip; }
+.gu-s5, .gu-s5 * { box-sizing: border-box; }
+.gu-s5 img { display: block; max-width: 100%; }
+.gu-s5 .gu-container { width: 100%; max-width: calc(1280px + 2 * var(--gu-side)); margin: 0 auto; padding: 0 var(--gu-side); }
+.gu-s5 .gu-h2 { margin: 0; color: inherit; font-family: "Marcellus", Georgia, serif; font-weight: 400; line-height: 1.2; letter-spacing: 0; }
+.gu-s5 .gu-h2 { font-size: 44px; }
+.gu-s5 .gu-text { margin: 0; font-size: 18px; line-height: 1.5; }
+.gu-s5 .gu-trust { padding: var(--gu-section) 0; background: var(--gu-background); text-align: center; }
+.gu-s5 .gu-trust-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; margin: 80px 0 32px; }
+.gu-s5 .gu-trust-number { width: 50px; height: 50px; margin: 0 auto 24px; }
+.gu-s5 .gu-trust-number-two { transform: translate(2.7px, 2.7px) scale(1.12); }
+@media (max-width: 1279px) {
+  .gu-s5 { --gu-side: 40px; --gu-section: 88px; }
+  .gu-s5 .gu-h2 { font-size: 38px; }
+  .gu-s5 .gu-trust-row { margin-top: 56px; }
+}
+@media (max-width: 991px) {
+  .gu-s5 .gu-h2 { font-size: 36px; }
+  .gu-s5 .gu-trust-row { gap: 32px; }
+}
+@media (max-width: 767px) {
+  .gu-s5 { --gu-side: 20px; --gu-section: 64px; --gu-overlap: 82px; }
+  .gu-s5 .gu-h2 { font-size: 32px; }
+  .gu-s5 .gu-trust { text-align: left; }
+  .gu-s5 .gu-trust-row { grid-template-columns: minmax(0, 1fr); gap: 48px; margin: 48px 0; }
+  .gu-s5 .gu-trust-number { margin: 0 0 20px; }
+}
+</style>
+<div class="gu-s5">
+<section class="gu-trust">
+  <div class="gu-container">
+    <h2 class="gu-h2">Why we wrote this guide</h2>
+    <div class="gu-trust-row">
+      <div class="gu-trust-item">
+        <img class="gu-trust-number" src="https://files.leadconnectorhq.com/file/6b3110db2af8f74da255851a/number-1.png" alt="1" width="50" height="50">
+        <p class="gu-text">We believe you should understand your skin before you choose a treatment.</p>
+      </div>
+      <div class="gu-trust-item">
+        <img class="gu-trust-number gu-trust-number-two" src="https://files.leadconnectorhq.com/file/6b3110dc666e5342570974fb/number-2.svg" alt="2" width="50" height="50">
+        <p class="gu-text">We cover the limits and risks, not only the benefits. Our sources are listed on the last page.</p>
+      </div>
+      <div class="gu-trust-item">
+        <img class="gu-trust-number" src="https://files.leadconnectorhq.com/file/6b3110dc0d9ed86d4b667901/number-3.png" alt="3" width="50" height="50">
+        <p class="gu-text">There&#8217;s no pressure to book. Take your time, and bring your notes to any clinic you trust.</p>
+      </div>
+    </div>
+    <p class="gu-text gu-trust-note">This guide is for general education. It is not a diagnosis or medical advice.</p>
+  </div>
+</section>
+</div>

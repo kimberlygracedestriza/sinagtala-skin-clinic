@@ -1,0 +1,69 @@
+<!-- SINAGTALA 1 of 7: Hero -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Marcellus&display=swap">
+<style>
+.gu-s1 { --gu-primary: #41466b; --gu-background: #f3f3f9; --gu-accent: #f4be9e; --gu-border: #c9cbe0; --gu-white: #ffffff; --gu-side: 64px; --gu-section: 112px; --gu-curve: min(6.25vw, 120px); --gu-overlap: max(72px, 5vw); background: var(--gu-white); color: var(--gu-primary); font-family: "Figtree", Arial, sans-serif; font-size: 18px; line-height: 1.5; overflow-x: clip; }
+.gu-s1, .gu-s1 * { box-sizing: border-box; }
+.gu-s1 img { display: block; max-width: 100%; }
+.gu-s1 .gu-container { width: 100%; max-width: calc(1280px + 2 * var(--gu-side)); margin: 0 auto; padding: 0 var(--gu-side); }
+.gu-s1 .gu-h1 { margin: 0; color: inherit; font-family: "Marcellus", Georgia, serif; font-weight: 400; line-height: 1.2; letter-spacing: 0; }
+.gu-s1 .gu-h1 { font-size: 64px; }
+.gu-s1 .gu-text { margin: 0; font-size: 18px; line-height: 1.5; }
+.gu-s1 .gu-mobile-only { display: none; }
+.gu-s1 .gu-button { display: inline-block; padding: 12px 24px; border-radius: 999px; background: var(--gu-accent); color: var(--gu-primary); font-size: 18px; font-weight: 700; line-height: 1.5; text-align: center; text-decoration: none; transition: background-color .2s; }
+.gu-s1 .gu-button:hover { background: #f7cfb6; }
+.gu-s1 .gu-button:focus-visible { outline: 3px solid var(--gu-accent); outline-offset: 3px; }
+.gu-s1 .gu-hero { position: relative; padding: 20px 0 calc(var(--gu-curve) * .5556); background: var(--gu-primary) url("https://files.leadconnectorhq.com/file/6b3110d664d9377c05a577fe/hero-bg.png") center / cover no-repeat; color: var(--gu-background); }
+.gu-s1 .gu-hero-logo { width: 150px; height: 60px; margin: 0 auto 40px; }
+.gu-s1 .gu-hero-row { display: grid; grid-template-columns: minmax(0, 520fr) minmax(0, 680fr); gap: 80px; align-items: center; }
+.gu-s1 .gu-hero-text { padding-top: 24px; }
+.gu-s1 .gu-hero-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: 32px; }
+.gu-s1 .gu-hero-photo { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; object-position: center bottom; }
+.gu-s1 .gu-hero-curve { position: absolute; left: 0; bottom: -1px; width: 100%; height: var(--gu-curve); }
+@media (max-width: 1279px) {
+  .gu-s1 { --gu-side: 40px; --gu-section: 88px; }
+  .gu-s1 .gu-h1 { font-size: 52px; }
+  .gu-s1 .gu-hero-row { gap: 48px; }
+  .gu-s1 .gu-hero-content { padding-bottom: calc(var(--gu-curve) * .7); }
+  .gu-s1 .gu-hero-photo { align-self: end; }
+}
+@media (max-width: 991px) {
+  .gu-s1 .gu-h1 { font-size: 44px; }
+  .gu-s1 .gu-hero-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+}
+@media (max-width: 767px) {
+  .gu-s1 { --gu-side: 20px; --gu-section: 64px; --gu-overlap: 82px; }
+  .gu-s1 .gu-h1 { font-size: 44px; }
+  .gu-s1 .gu-desktop-only { display: none; }
+  .gu-s1 .gu-mobile-only { display: block; }
+  .gu-s1 .gu-hero { padding: 2px 0 0; background-image: url("https://files.leadconnectorhq.com/file/6b3110d62af8f74da2558457/hero-bg-mobile.png"); }
+  .gu-s1 .gu-hero-logo { margin-bottom: 50px; }
+  .gu-s1 .gu-hero-row { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .gu-s1 .gu-hero-content { padding-bottom: 0; }
+  .gu-s1 .gu-hero-text { padding-top: 20px; }
+  .gu-s1 .gu-hero-actions { gap: 4px; margin-top: 24px; }
+  .gu-s1 .gu-hero-note { font-size: 16px; }
+  .gu-s1 .gu-hero-photo { max-width: 440px; margin: 0 auto; aspect-ratio: 350 / 299; object-fit: cover; object-position: center 17.5%; }
+  .gu-s1 .gu-hero-curve { display: none; }
+}
+html:has(.gu-s1) { scroll-behavior: smooth; }
+</style>
+<div class="gu-s1">
+<header class="gu-hero">
+<div class="gu-container gu-hero-inner">
+  <img class="gu-hero-logo" src="https://files.leadconnectorhq.com/file/6b3110db39728eea04df1887/logo-light.png" alt="Sinagtala Skin Clinic" width="150" height="60">
+  <div class="gu-hero-row">
+    <div class="gu-hero-content">
+      <h1 class="gu-h1">Facial, peel, or laser: which should you ask about?</h1>
+      <p class="gu-text gu-hero-text gu-desktop-only">A free, plain-language guide for first-timers. Compare facials, peels and lasers by results, recovery time and cost before you book anything.</p>
+      <p class="gu-text gu-hero-text gu-mobile-only">Get a free guide to acne marks and uneven skin tone. Stop guessing and know where to start.</p>
+      <div class="gu-hero-actions">
+        <a class="gu-button" href="#gu-form">Send me the free guide</a>
+        <p class="gu-text gu-hero-note">Free PDF &#183; 10-minute read &#183; Made for reading on your phone</p>
+      </div>
+    </div>
+    <img class="gu-hero-photo" src="https://files.leadconnectorhq.com/file/6b3110d8666e53425709749f/hero-woman.png" alt="Woman with shoulder-length dark hair touching her cheek" width="680" height="680">
+  </div>
+</div>
+<img class="gu-hero-curve" src="https://files.leadconnectorhq.com/file/6b3110d8666e534257097493/hero-curve.png" alt="">
+  </header>
+</div>
