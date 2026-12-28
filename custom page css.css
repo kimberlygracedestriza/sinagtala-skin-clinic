@@ -1,0 +1,44 @@
+html, body {
+    overflow-x: clip;
+}
+
+.gu-s1, .gu-s4, .gu-s5, .gu-s6, .gu-s7 {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-left: calc(50% - 50vw) !important;
+}
+
+/* Center the hero circles behind the photo (tablet and desktop) */
+@media (min-width: 768px) {
+    .gu-s1 header.gu-hero {
+        --w: 680px;
+        --x: calc(50vw + 293px);
+        --min: 1650px;
+        --size: max(var(--min), (100vw - var(--x)) / 0.264);
+        background-size: var(--size) auto;
+        background-position: left calc(var(--x) - var(--size) * 0.736)
+      bottom calc(var(--gu-curve) * 0.5556 + var(--w) * 0.441 - var(--size) * 0.2016);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1407px) {
+    .gu-s1 header.gu-hero {
+        --w: calc((100vw - 208px) * 0.5667);
+        --x: calc(71.667vw - 11px);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+    .gu-s1 header.gu-hero {
+        --w: calc((100vw - 128px) * 0.5667);
+        --x: calc(71.667vw - 9px);
+        --min: 1560px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .gu-s1 header.gu-hero {
+        --w: calc(50vw - 52px);
+        --x: calc(75vw - 18px);
+    }
+}
