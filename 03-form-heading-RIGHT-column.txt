@@ -22,6 +22,8 @@
 @media (min-width: 768px) {
   .c-column:has(.gu-s3) { align-self: center; padding-top: 40px !important; padding-bottom: 40px !important; }
 }
+/* The form style keeps a ticked box white, which hides its white tick */
+.c-form input[type="checkbox"]:checked { border-color: #41466b !important; background-color: #41466b !important; }
 </style>
 <div class="gu-s3">
 <h2 class="gu-h2" id="gu-form">Where should we send your guide?</h2>
