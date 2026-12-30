@@ -110,21 +110,14 @@
   align-items: center;
 }
 .gu-guide-text { max-width: 520px; padding-top: 24px; }
-.gu-guide-image {
-  position: relative;
+.gu-guide-video {
   width: 100%;
   max-width: 544px;
-  aspect-ratio: 544 / 479;
+  aspect-ratio: 1440 / 1268;
   margin: 24px 0;
   overflow: hidden;
 }
-.gu-page .gu-guide-image-file {
-  position: absolute;
-  top: -15.08%;
-  left: 0;
-  width: 100%;
-  height: 138.93%;
-}
+.gu-guide-video video { display: block; width: 100%; height: 100%; object-fit: cover; }
 .gu-inside-list {
   display: grid;
   gap: 8px;
@@ -249,7 +242,7 @@
   .gu-hero-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
   .gu-guide { padding: 72px 0; }
   .gu-guide-row, .gu-learn-row { grid-template-columns: minmax(0, 1fr); }
-  .gu-guide-image, .gu-learn-image { margin-right: auto; margin-left: auto; }
+  .gu-guide-video, .gu-learn-image { margin-right: auto; margin-left: auto; }
   .gu-form-card { min-height: 0; }
   .gu-form-placeholder { min-height: 480px; }
   .gu-learn-text { min-height: 0; }

@@ -147,6 +147,7 @@
       "url(\"data:image/svg+xml," + encodeURIComponent(
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" preserveAspectRatio="none"><path d="' + STAR + '"/></svg>') + "\")");
 
+    guideVideo(false);
     smoothScroll(gsap, ScrollTrigger);
     reveals(gsap, ScrollTrigger);
     shimmer(gsap, ScrollTrigger);
@@ -158,6 +159,28 @@
       height = document.body.offsetHeight;
       clearTimeout(timer);
       timer = setTimeout(function () { ScrollTrigger.refresh(); }, 200);
+    });
+  }
+
+  // Guide video: play once when scrolled to, then hold on the full set of mockups
+  function guideVideo(reduceMotion) {
+    all(".gu-guide-video video").forEach(function (video) {
+      if (reduceMotion) {
+        var showEnd = function () { video.pause(); video.currentTime = video.duration; };
+        if (video.readyState) showEnd();
+        else video.addEventListener("loadedmetadata", showEnd, { once: true });
+        return;
+      }
+      if (!window.IntersectionObserver) return;
+      video.removeAttribute("autoplay");
+      video.pause();
+      video.currentTime = 0;
+      new IntersectionObserver(function (entries, observer) {
+        if (!entries[entries.length - 1].isIntersecting) return;
+        observer.disconnect();
+        var playing = video.play();
+        if (playing) playing.catch(function () { video.controls = true; });  // e.g. battery saver blocks autoplay
+      }, { threshold: 0.4 }).observe(video);
     });
   }
 
@@ -352,7 +375,7 @@
 
   function boot() {
     if (!window.gsap || !window.ScrollTrigger) return;  // libraries blocked: leave the page as it is
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return guideVideo(true);
 
     // HighLevel rebuilds the page once after loading and announces it with "hydrationDone"
     if (!document.querySelector(".gu-s1, .gu-t1") || !window.__NUXT__) return start();
