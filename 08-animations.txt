@@ -226,8 +226,8 @@
     // Guide mockups: grow in, then drift gently while scrolling
     all(".gu-guide-image, .gu-learn-image").forEach(function (box) {
       if (canHide(box)) {
-        gsap.from(box, {
-          opacity: 0, scale: 0.92, duration: 1.2, ease: "power3.out",
+        gsap.fromTo(box, { opacity: 0, scale: 0.92 }, {
+          opacity: 1, scale: 1, duration: 1.2, ease: "power3.out",
           scrollTrigger: whenSeen(box)
         });
       }
