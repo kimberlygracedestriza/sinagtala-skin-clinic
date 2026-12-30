@@ -55,7 +55,6 @@
     ".gu-guide-content > .gu-h2", ".gu-guide-text", ".gu-inside > .gu-h3", ".gu-inside-item",
     ".gu-form-card", ".gu-s3 > .gu-h2",
     ".gu-learn-content > .gu-h2", ".gu-learn-text", ".gu-learn-item",
-    ".gu-trust .gu-h2", ".gu-trust-item", ".gu-trust-note",
     ".gu-cta-inner > *", ".gu-footer-logo", ".gu-footer-row",
     ".gu-header .gu-container > *", ".gu-steps > .gu-h2", ".gu-photo", ".gu-item",
     ".gu-help > .gu-h2", ".gu-help > .gu-button", ".gu-footer .gu-logo", ".gu-bottom"
@@ -220,6 +219,11 @@
 
     function onScreen(el) { return el.getBoundingClientRect().top < innerHeight; }
 
+    // The older motion block in the Hero element fades these too. Two fades at once look
+    // jerky and can leave items hidden, so switch its fade off for everything animated here.
+    all(REVEAL + ",.gu-guide-image,.gu-learn-image,.gu-trust .gu-h2,.gu-trust-item,.gu-trust-note")
+      .forEach(function (el) { el.removeAttribute("data-gu-reveal"); });
+
     var items = all(REVEAL).filter(canHide);
     // Already on screen: play now. Further down: wait until it is scrolled to.
     var now = items.filter(onScreen);
@@ -255,8 +259,34 @@
       });
     });
 
-    // Icons and number badges pop in
-    all(".gu-learn-icon, .gu-trust-number").filter(canHide).forEach(function (icon) {
+    // "Why we wrote this guide": one soft fade-up, with each number growing in along with its text
+    var soft = all(".gu-trust .gu-h2, .gu-trust-item, .gu-trust-note");
+    soft = soft.filter(canHide);
+    if (soft.length) {
+      gsap.set(soft, { opacity: 0, y: 24, willChange: "transform,opacity" });
+      var numbers = soft.map(function (el) {
+        var number = el.querySelector(".gu-trust-number");
+        return number && gsap.from(number, {
+          scale: 0.8, duration: 1.2, ease: "power2.out", paused: true, clearProps: "transform"
+        });
+      });
+      ScrollTrigger.batch(soft, {
+        start: "clamp(top 85%)", once: true,
+        onEnter: function (batch) {
+          batch.forEach(function (el, i) {
+            var number = numbers[soft.indexOf(el)];
+            gsap.to(el, {
+              opacity: 1, y: 0, duration: 1.2, delay: i * 0.15, ease: "power2.out",
+              clearProps: "opacity,transform,willChange"
+            });
+            if (number) number.delay(i * 0.15).restart(true);
+          });
+        }
+      });
+    }
+
+    // Icons pop in
+    all(".gu-learn-icon").filter(canHide).forEach(function (icon) {
       gsap.from(icon, {
         scale: 0.4, rotation: -25, duration: 1, ease: "back.out(2)", clearProps: "transform",
         scrollTrigger: whenSeen(icon)
