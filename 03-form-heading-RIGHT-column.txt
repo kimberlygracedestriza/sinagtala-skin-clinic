@@ -18,6 +18,10 @@
   .gu-s3 .gu-h2 { font-size: 32px; }
 }
 .gu-s3 .gu-h2 { scroll-margin-top: 60px; }
+/* Tablet and desktop: form card fits its content instead of stretching to the left column */
+@media (min-width: 768px) {
+  .c-column:has(.gu-s3) { align-self: center; padding-top: 40px !important; padding-bottom: 40px !important; }
+}
 </style>
 <div class="gu-s3">
 <h2 class="gu-h2" id="gu-form">Where should we send your guide?</h2>
