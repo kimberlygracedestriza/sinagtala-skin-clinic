@@ -37,13 +37,16 @@
   /* phones: show the form column first, as in the mobile design */
   div:has(.gu-s2):not(:has(.gu-s3)) { order: 2; }
 }
+.gu-s2 .gu-guide-video { width: 100%; max-width: 544px; aspect-ratio: 16 / 9; margin: 24px 0; border-radius: 16px; overflow: hidden; }
+.gu-s2 .gu-guide-video video { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 991px) { .gu-s2 .gu-guide-video { margin-right: auto; margin-left: auto; } }
 </style>
 <div class="gu-s2">
 <div class="gu-guide-content">
   <h2 class="gu-h2">A First-Timer&#8217;s Guide to Acne Marks and Uneven Skin Tone</h2>
   <p class="gu-text gu-guide-text">A free, plain-language guide for first-timers. Compare facials, peels and lasers by results, recovery time and cost before you book anything.</p>
-  <div class="gu-guide-image">
-    <img class="gu-guide-image-file" src="https://files.leadconnectorhq.com/file/6b3110d664d9377c05a577f4/guide-devices.png" alt="The free guide shown as a book and on a monitor, laptop, tablet and phones">
+  <div class="gu-guide-video gu-photo">
+    <video src="https://files.leadconnectorhq.com/file/6b351f09e0163742de9672cd/untitled-scene-12-30-15-09-43-clip-1-3972a11d-1.mp4" autoplay muted loop playsinline aria-label="The free guide shown as a book and on a monitor, laptop, tablet and phones"></video>
   </div>
   <div class="gu-inside">
     <h3 class="gu-h3">What&#8217;s inside</h3>
