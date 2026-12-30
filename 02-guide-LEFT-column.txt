@@ -46,8 +46,7 @@
   <h2 class="gu-h2">A First-Timer&#8217;s Guide to Acne Marks and Uneven Skin Tone</h2>
   <p class="gu-text gu-guide-text">A free, plain-language guide for first-timers. Compare facials, peels and lasers by results, recovery time and cost before you book anything.</p>
   <div class="gu-guide-video gu-photo">
-    <!-- Upload images/guide-mockups.mp4 to Media Storage, then replace PASTE-VIDEO-LINK-HERE with its link -->
-    <video src="PASTE-VIDEO-LINK-HERE" autoplay muted playsinline aria-label="The free guide shown as a book and on a monitor, laptop, tablet and phones"></video>
+    <video src="https://files.leadconnectorhq.com/file/6b352699596b343dddc6e64f/guide-mockups-small.mp4" autoplay muted playsinline aria-label="The free guide shown as a book and on a monitor, laptop, tablet and phones"></video>
   </div>
   <div class="gu-inside">
     <h3 class="gu-h3">What&#8217;s inside</h3>
